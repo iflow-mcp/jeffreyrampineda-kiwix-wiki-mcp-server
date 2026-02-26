@@ -1,5 +1,5 @@
 {
-  "name": "kiwix-wiki-mcp-server",
+  "name": "@iflow-mcp/jeffreyrampineda-kiwix-wiki-mcp-server",
   "version": "1.0.0",
   "description": "MCP server for accessing offline Wikipedia and other content through Kiwix",
   "license": "ISC",
@@ -7,7 +7,7 @@
   "type": "module",
   "main": "main.js",
   "bin": {
-    "kiwix-wiki": "./build/main.js"
+    "iflow-mcp_jeffreyrampineda-kiwix-wiki-mcp-server": "./build/main.js"
   },
   "scripts": {
     "build": "tsc",

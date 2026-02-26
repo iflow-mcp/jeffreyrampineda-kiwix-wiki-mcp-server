@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
@@ -9,10 +10,6 @@ const USER_AGENT = "kiwix-mcp-server/1.0";
 const server = new McpServer({
   name: "kiwix-wiki",
   version: "1.0.0",
-  capabilities: {
-    resources: {},
-    tools: {},
-  },
 });
 
 // Helper function for making Kiwix API requests
